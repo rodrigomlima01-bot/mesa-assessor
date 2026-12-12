@@ -3,8 +3,8 @@
   "apply": {
     "selic": 13.75,
     "cdi": 13.65,
-    "ipca": 4.63,
-    "dolar": 5.7344
+    "ipca": 4.82,
+    "dolar": 5.7407
   },
   "ref": [
     {
@@ -15,17 +15,17 @@
     {
       "l": "CDI",
       "v": "13,65% a.a.",
-      "d": "dado de 09/12/2026"
+      "d": "dado de 10/12/2026"
     },
     {
       "l": "IPCA em 12 meses",
-      "v": "4,63%",
-      "d": "IBGE, referência 10/2026"
+      "v": "4,82%",
+      "d": "IBGE, referência 11/2026"
     },
     {
       "l": "Dólar",
-      "v": "R$ 5,73",
-      "d": "PTAX de 10/12/2026"
+      "v": "R$ 5,74",
+      "d": "PTAX de 11/12/2026"
     },
     {
       "l": "Ibovespa",
